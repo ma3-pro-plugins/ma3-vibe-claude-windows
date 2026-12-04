@@ -1,0 +1,25 @@
+{
+  "name": "ma3-pro-plugins",
+  "description": "MA3-Pro-Plugins for grandMA3: MA3 Vibe for Claude Code. For a Windows only.",
+  "owner": {
+    "name": "MA3-Pro-Plugins",
+    "url": "https://shop.ma3-pro-plugins.com"
+  },
+  "plugins": [
+    {
+      "name": "ma3-vibe",
+      "displayName": "MA3 Vibe",
+      "author": {
+        "name": "MA3-Pro-Plugins",
+        "url": "https://shop.ma3-pro-plugins.com"
+      },
+      "source": {
+        "source": "archive",
+        "url": "https://shop.ma3-pro-plugins.com/agent-plugins/claude/0.2.2/ma3-vibe-0.2.2-windows.zip",
+        "sha256": "ea844c2f771d28ae46ee2f964fdb7faa89f0321aff49c7e318dc455d0f4c0965"
+      },
+      "description": "Work on a grandMA3 show with Claude Code: MA3 Vibe's grandMA3 knowledge base, and your console or onPC through bridge-server on this computer. For a Windows only.",
+      "version": "0.2.2"
+    }
+  ]
+}
